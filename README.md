@@ -39,7 +39,7 @@ Add a new entry to the `tools` vector with the display name, CLI command, and de
 std::vector<ToolCommand> tools = {
     { "IP Config",      "ipconfig /all",       "Displays full TCP/IP network configuration." },
     { "Ping Localhost", "ping -n 4 127.0.0.1", "Tests local network stack response time." },
-    { "Your Tool Name", "your command here",   "Description shown in the top-right panel." }
+    { "Tool Name", "tool command",   "Description shown in the top-right panel." }
 };
 ```
 
@@ -49,6 +49,6 @@ Add the tool's exact display name into any folder inside `treeLayout`:
 ```cpp
 std::vector<TreeCategory> treeLayout = {
     { "Network", { "IP Config", "Ping Localhost" } },
-    { "Custom",  { "Your Tool Name" } }
+    { "Custom",  { "Tool Name" } }
 };
 ```
